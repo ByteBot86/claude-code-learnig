@@ -1,6 +1,0 @@
-- generic [active] [ref=e1]:
-  - main [ref=e2]:
-    - heading "Preview" [level=2] [ref=e4]
-  - button "Open Next.js Dev Tools" [ref=e71] [cursor=pointer]:
-    - img [ref=e72]
-  - alert [ref=e75]
