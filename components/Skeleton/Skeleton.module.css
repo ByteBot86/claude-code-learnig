@@ -1,0 +1,58 @@
+@reference "../../app/globals.css";
+
+.card {
+  @apply rounded-lg p-5;
+  background-color: var(--color-lighter);
+  border: 1px solid var(--color-light);
+}
+
+.block {
+  border-radius: 4px;
+  background: linear-gradient(
+    90deg,
+    var(--color-light) 25%,
+    #1a2538 50%,
+    var(--color-light) 75%
+  );
+  background-size: 800px 100%;
+  animation: shimmer 1.6s infinite linear;
+}
+
+.header {
+  @apply flex gap-4 items-start mb-5;
+}
+
+.avatar {
+  @apply shrink-0;
+  width: 56px;
+  height: 56px;
+  border-radius: 50%;
+}
+
+.headerLines {
+  @apply flex flex-col gap-2 flex-1 pt-1;
+}
+
+.lineTitle {
+  height: 14px;
+  width: 75%;
+}
+
+.lineSub {
+  height: 12px;
+  width: 55%;
+}
+
+.body {
+  @apply flex flex-col gap-3;
+}
+
+.lineFull {
+  height: 12px;
+  width: 100%;
+}
+
+.lineShort {
+  height: 12px;
+  width: 60%;
+}
