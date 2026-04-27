@@ -1,0 +1,35 @@
+.form {
+  @apply flex flex-col gap-4 mt-6;
+}
+
+.field {
+  @apply flex flex-col gap-1;
+}
+
+.field label {
+  @apply text-sm font-medium text-body;
+}
+
+.field input {
+  @apply w-full px-3 py-2 rounded-md bg-lighter text-heading border border-transparent focus:outline-none focus:border-primary;
+}
+
+.passwordWrapper {
+  @apply relative;
+}
+
+.passwordWrapper input {
+  @apply pr-10;
+}
+
+.toggleBtn {
+  @apply absolute right-3 top-1/2 -translate-y-1/2 text-body hover:text-heading transition-colors;
+}
+
+.switchText {
+  @apply text-sm text-center text-body mt-2;
+}
+
+.switchText a {
+  @apply text-primary hover:text-secondary underline;
+}
