@@ -1,5 +1,5 @@
 @reference "../../app/globals.css";
 
 .footer {
-  @apply text-center text-sm text-body py-4 mt-auto;
+  @apply flex flex-col items-center gap-1 text-center text-sm text-body py-4 mt-auto;
 }

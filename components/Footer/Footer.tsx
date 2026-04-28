@@ -15,5 +15,10 @@ function formatDate(d: Date): string {
 export default function Footer() {
   const [date] = useState(() => formatDate(new Date()))
 
-  return <footer className={styles.footer}>{date}</footer>
+  return (
+    <footer className={styles.footer}>
+      <span>&copy; {new Date().getFullYear()} acme. All rights reserved.</span>
+      <span>{date}</span>
+    </footer>
+  )
 }
