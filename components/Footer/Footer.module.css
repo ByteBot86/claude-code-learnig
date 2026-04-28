@@ -1,0 +1,5 @@
+@reference "../../app/globals.css";
+
+.footer {
+  @apply text-center text-sm text-body py-4 mt-auto;
+}
