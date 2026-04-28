@@ -1,6 +1,9 @@
+import HeistSummary from "@/components/HeistSummary"
+
 export default function HeistsPage() {
   return (
     <div className="page-content">
+      <HeistSummary active={3} assigned={5} expired={12} />
       <div className="active-heists">
         <h2>Your Active Heists</h2>
       </div>

@@ -1,0 +1,27 @@
+.summary {
+  @apply flex gap-6 p-4 rounded-lg bg-light border border-lighter;
+}
+
+.stat {
+  @apply flex flex-col items-center gap-1;
+}
+
+.value {
+  @apply text-2xl font-bold text-heading;
+}
+
+.label {
+  @apply text-xs uppercase tracking-wide text-body;
+}
+
+.active {
+  @apply text-success;
+}
+
+.assigned {
+  @apply text-primary;
+}
+
+.expired {
+  @apply text-body;
+}
