@@ -20,4 +20,9 @@ describe("Footer", () => {
     render(<Footer />)
     expect(screen.getByRole("contentinfo")).toHaveTextContent("Fri, Mar 15, 2024")
   })
+
+  it("displays the have a great day tagline", () => {
+    render(<Footer />)
+    expect(screen.getByRole("contentinfo")).toHaveTextContent("Have a great day!")
+  })
 })

@@ -3,3 +3,11 @@
 .footer {
   @apply text-center text-sm text-body py-4 mt-auto;
 }
+
+.footer p {
+  @apply m-0;
+}
+
+.tagline {
+  @apply mt-1;
+}
