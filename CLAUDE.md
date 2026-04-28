@@ -16,7 +16,7 @@ npx vitest run -t "test name"     # run tests matching a name pattern
 
 ## Architecture
 
-**Next.js 16 App Router** with React 19 and TypeScript strict mode.
+**Next.js 16 App Router** with React 19 and TypeScript strict mode. The app is called **Pocket Heist** — a gamified micro-task/office-missions management tool.
 
 ### Route groups
 
@@ -30,7 +30,7 @@ The root `app/layout.tsx` only sets `<html>`, `<body>`, and global metadata — 
 ### Components and styling
 
 - Components live under `components/<Name>/` with an `index.ts` barrel export and a co-located `*.module.css` for scoped styles.
-- Tailwind v4 is wired through PostCSS. Theme tokens (colors, font) are declared as `@theme` CSS variables in `app/globals.css`, alongside shared layout utility classes (`.page-content`, `.center-content`, `.form-title`).
+- Tailwind v4 is wired through PostCSS. Theme tokens (colors, font) are declared as `@theme` CSS variables in `app/globals.css`, alongside shared layout utility classes (`.page-content`, `.center-content`, `.form-title`, `.btn`).
 - Pattern: use Tailwind utilities for layout/spacing and CSS Modules with `@apply` for component-specific style bundles.
 - `app/(public)/preview/` is a scratch page for previewing newly built UI components in isolation.
 
@@ -43,9 +43,9 @@ The root `app/layout.tsx` only sets `<html>`, `<body>`, and global metadata — 
 - Vitest + `@testing-library/react` running in jsdom.
 - `vitest.setup.ts` registers `@testing-library/jest-dom/vitest` matchers.
 - `globals: true` in `vitest.config.mts` plus `"types": ["vitest/globals"]` in `tsconfig.json` means `describe`, `it`, `expect` are ambient — no imports needed.
-- Tests are co-located with the code they cover.
+- Tests live in `tests/components/` (not co-located with source files).
 
-### Additional preferences
+### Git
 
-- use the 'git switch -c' to switch to new branches, not 'git checkout'
-- use minimal project dependencies
+- Use `git switch -c` to create new branches, not `git checkout -b`.
+- Keep project dependencies minimal.
