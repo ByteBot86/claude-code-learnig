@@ -1,4 +1,4 @@
-import { render, screen, act } from "@testing-library/react"
+import { render, screen } from "@testing-library/react"
 import Footer from "@/components/Footer"
 
 describe("Footer", () => {
@@ -11,17 +11,13 @@ describe("Footer", () => {
     vi.useRealTimers()
   })
 
-  it("renders a footer element", async () => {
-    await act(async () => {
-      render(<Footer />)
-    })
+  it("renders a footer element", () => {
+    render(<Footer />)
     expect(screen.getByRole("contentinfo")).toBeInTheDocument()
   })
 
-  it("displays the current date formatted as short weekday, month, day and year", async () => {
-    await act(async () => {
-      render(<Footer />)
-    })
+  it("displays the current date formatted as short weekday, month, day and year", () => {
+    render(<Footer />)
     expect(screen.getByRole("contentinfo")).toHaveTextContent("Fri, Mar 15, 2024")
   })
 })
