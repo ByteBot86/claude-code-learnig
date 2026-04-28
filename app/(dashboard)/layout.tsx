@@ -1,5 +1,6 @@
 // components
 import Navbar from "@/components/Navbar"
+import Footer from "@/components/Footer"
 
 export default function HeistsLayout({
   children,
@@ -10,6 +11,7 @@ export default function HeistsLayout({
     <>
       <Navbar />
       <main>{children}</main>
+      <Footer />
     </>
   )
 }
